@@ -1,3 +1,14 @@
+> **Historical fork, version 11.** The default branch is retained for reference.
+> Do not use it as a release dependency. Its original no-std dependency graph
+> requires the withdrawn core2 crate, so a fresh Cargo resolution fails.
+> The badge below describes upstream.
+>
+> For the active implementation see [rust-bitcoin/rust-miniscript](https://git.rust-bitcoin.org/rust-bitcoin/rust-miniscript/).
+> The wallet policy hash support landed in [#935](https://github.com/rust-bitcoin/rust-miniscript/pull/935).
+> Revision [ff4732e](https://github.com/rust-bitcoin/rust-miniscript/commit/ff4732e5f75aa555682343cb180fa72ee3e8e9d5)
+> includes that change and the Taproot formatting fix in #953. Use the revision
+> recorded by the consuming project, and verify its source as well as its version.
+
 ![Build](https://github.com/rust-bitcoin/rust-miniscript/workflows/Continuous%20integration/badge.svg)
 
 **Minimum Supported Rust Version:** 1.56.1
